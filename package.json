@@ -13,7 +13,8 @@
     "packages/sync-github-data"
   ],
   "scripts": {
-    "prepare": "husky install"
+    "prepare": "husky install",
+    "preinstall": "node preinstall.js"
   },
   "devDependencies": {
     "husky": "^8.0.1",
